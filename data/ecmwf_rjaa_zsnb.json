@@ -1,5 +1,5 @@
 {
-  "updatedUtc": "2026-12-31T02:59:05Z",
+  "updatedUtc": "2026-12-31T16:37:54Z",
   "source": "ECMWF Open Data (IFS)",
   "license": "CC-BY-4.0",
   "attribution": "© European Centre for Medium-Range Weather Forecasts (ECMWF). Source: www.ecmwf.int. Licensed under CC-BY-4.0.",
@@ -21,80 +21,80 @@
       "levels": [
         {
           "fl": 10,
-          "dir": 23,
-          "speed": 16.0,
+          "dir": 289,
+          "speed": 4.3,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 50,
-          "dir": 197,
-          "speed": 20.4,
-          "vws": 110.0,
-          "dirShift": 4350.0
+          "dir": 212,
+          "speed": 30.4,
+          "vws": 652.5,
+          "dirShift": 1925.0
         },
         {
           "fl": 90,
-          "dir": 227,
-          "speed": 30.3,
-          "vws": 247.5,
-          "dirShift": 750.0
+          "dir": 267,
+          "speed": 21.3,
+          "vws": 227.5,
+          "dirShift": 1375.0
         },
         {
           "fl": 130,
-          "dir": 256,
-          "speed": 40.4,
-          "vws": 252.5,
-          "dirShift": 725.0
+          "dir": 272,
+          "speed": 54.4,
+          "vws": 827.5,
+          "dirShift": 125.0
         },
         {
           "fl": 170,
-          "dir": 256,
-          "speed": 60.4,
-          "vws": 500.0,
-          "dirShift": 0.0
+          "dir": 255,
+          "speed": 61.9,
+          "vws": 187.5,
+          "dirShift": 425.0
         },
         {
           "fl": 210,
-          "dir": 274,
-          "speed": 86.4,
-          "vws": 650.0,
-          "dirShift": 450.0
+          "dir": 254,
+          "speed": 79.5,
+          "vws": 440.0,
+          "dirShift": 25.0
         },
         {
           "fl": 250,
-          "dir": 268,
-          "speed": 91.0,
-          "vws": 115.0,
-          "dirShift": 150.0
+          "dir": 254,
+          "speed": 83.6,
+          "vws": 102.5,
+          "dirShift": 0.0
         },
         {
           "fl": 290,
           "dir": 270,
-          "speed": 102.0,
-          "vws": 275.0,
-          "dirShift": 50.0
+          "speed": 104.7,
+          "vws": 527.5,
+          "dirShift": 400.0
         },
         {
           "fl": 330,
-          "dir": 281,
-          "speed": 119.5,
-          "vws": 437.5,
-          "dirShift": 275.0
+          "dir": 277,
+          "speed": 113.4,
+          "vws": 217.5,
+          "dirShift": 175.0
         },
         {
           "fl": 370,
-          "dir": 281,
-          "speed": 119.5,
+          "dir": 277,
+          "speed": 113.4,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 410,
-          "dir": 285,
-          "speed": 121.1,
-          "vws": 40.0,
-          "dirShift": 100.0
+          "dir": 279,
+          "speed": 133.9,
+          "vws": 512.5,
+          "dirShift": 50.0
         }
       ]
     },
@@ -103,80 +103,80 @@
       "levels": [
         {
           "fl": 10,
-          "dir": 1,
-          "speed": 15.2,
+          "dir": 337,
+          "speed": 4.3,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 50,
-          "dir": 210,
-          "speed": 20.9,
-          "vws": 142.5,
-          "dirShift": 3775.0
+          "dir": 212,
+          "speed": 28.3,
+          "vws": 600.0,
+          "dirShift": 3125.0
         },
         {
           "fl": 90,
-          "dir": 239,
-          "speed": 24.6,
-          "vws": 92.5,
-          "dirShift": 725.0
+          "dir": 270,
+          "speed": 24.3,
+          "vws": 100.0,
+          "dirShift": 1450.0
         },
         {
           "fl": 130,
-          "dir": 252,
-          "speed": 36.8,
-          "vws": 305.0,
-          "dirShift": 325.0
+          "dir": 265,
+          "speed": 52.1,
+          "vws": 695.0,
+          "dirShift": 125.0
         },
         {
           "fl": 170,
-          "dir": 255,
-          "speed": 60.7,
-          "vws": 597.5,
-          "dirShift": 75.0
+          "dir": 258,
+          "speed": 66.2,
+          "vws": 352.5,
+          "dirShift": 175.0
         },
         {
           "fl": 210,
-          "dir": 270,
-          "speed": 86.9,
-          "vws": 655.0,
-          "dirShift": 375.0
+          "dir": 251,
+          "speed": 78.2,
+          "vws": 300.0,
+          "dirShift": 175.0
         },
         {
           "fl": 250,
-          "dir": 267,
+          "dir": 255,
           "speed": 86.9,
-          "vws": 0.0,
-          "dirShift": 75.0
-        },
-        {
-          "fl": 290,
-          "dir": 271,
-          "speed": 102.2,
-          "vws": 382.5,
+          "vws": 217.5,
           "dirShift": 100.0
         },
         {
+          "fl": 290,
+          "dir": 270,
+          "speed": 105.6,
+          "vws": 467.5,
+          "dirShift": 375.0
+        },
+        {
           "fl": 330,
-          "dir": 281,
-          "speed": 119.6,
-          "vws": 435.0,
-          "dirShift": 250.0
+          "dir": 277,
+          "speed": 113.8,
+          "vws": 205.0,
+          "dirShift": 175.0
         },
         {
           "fl": 370,
-          "dir": 281,
-          "speed": 119.6,
+          "dir": 277,
+          "speed": 113.8,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 410,
-          "dir": 285,
-          "speed": 126.3,
-          "vws": 167.5,
-          "dirShift": 100.0
+          "dir": 280,
+          "speed": 134.5,
+          "vws": 517.5,
+          "dirShift": 75.0
         }
       ]
     },
@@ -185,80 +185,80 @@
       "levels": [
         {
           "fl": 10,
-          "dir": 76,
-          "speed": 7.2,
+          "dir": 8,
+          "speed": 6.9,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 50,
-          "dir": 279,
-          "speed": 6.9,
-          "vws": 7.5,
-          "dirShift": 3925.0
+          "dir": 322,
+          "speed": 17.0,
+          "vws": 252.5,
+          "dirShift": 1150.0
         },
         {
           "fl": 90,
-          "dir": 239,
-          "speed": 36.4,
-          "vws": 737.5,
-          "dirShift": 1000.0
+          "dir": 259,
+          "speed": 26.8,
+          "vws": 245.0,
+          "dirShift": 1575.0
         },
         {
           "fl": 130,
-          "dir": 238,
-          "speed": 50.2,
-          "vws": 345.0,
-          "dirShift": 25.0
+          "dir": 226,
+          "speed": 37.7,
+          "vws": 272.5,
+          "dirShift": 825.0
         },
         {
           "fl": 170,
-          "dir": 269,
-          "speed": 52.0,
-          "vws": 45.0,
-          "dirShift": 775.0
+          "dir": 255,
+          "speed": 54.7,
+          "vws": 425.0,
+          "dirShift": 725.0
         },
         {
           "fl": 210,
-          "dir": 279,
-          "speed": 61.4,
-          "vws": 235.0,
-          "dirShift": 250.0
+          "dir": 269,
+          "speed": 90.6,
+          "vws": 897.5,
+          "dirShift": 350.0
         },
         {
           "fl": 250,
-          "dir": 272,
-          "speed": 106.8,
-          "vws": 1135.0,
-          "dirShift": 175.0
-        },
-        {
-          "fl": 290,
-          "dir": 272,
-          "speed": 137.1,
-          "vws": 757.5,
+          "dir": 269,
+          "speed": 147.6,
+          "vws": 1425.0,
           "dirShift": 0.0
         },
         {
+          "fl": 290,
+          "dir": 273,
+          "speed": 168.3,
+          "vws": 517.5,
+          "dirShift": 100.0
+        },
+        {
           "fl": 330,
-          "dir": 279,
-          "speed": 152.6,
-          "vws": 387.5,
-          "dirShift": 175.0
+          "dir": 278,
+          "speed": 174.7,
+          "vws": 160.0,
+          "dirShift": 125.0
         },
         {
           "fl": 370,
-          "dir": 279,
-          "speed": 152.6,
+          "dir": 278,
+          "speed": 174.7,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 410,
-          "dir": 277,
-          "speed": 133.2,
-          "vws": 485.0,
-          "dirShift": 50.0
+          "dir": 269,
+          "speed": 147.3,
+          "vws": 685.0,
+          "dirShift": 225.0
         }
       ]
     },
@@ -267,80 +267,80 @@
       "levels": [
         {
           "fl": 10,
-          "dir": 71,
-          "speed": 22.9,
+          "dir": 17,
+          "speed": 11.3,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 50,
-          "dir": 117,
-          "speed": 9.1,
-          "vws": 345.0,
-          "dirShift": 1150.0
+          "dir": 283,
+          "speed": 11.6,
+          "vws": 7.5,
+          "dirShift": 2350.0
         },
         {
           "fl": 90,
-          "dir": 235,
-          "speed": 31.9,
-          "vws": 570.0,
-          "dirShift": 2950.0
+          "dir": 253,
+          "speed": 27.7,
+          "vws": 402.5,
+          "dirShift": 750.0
         },
         {
           "fl": 130,
-          "dir": 237,
-          "speed": 37.7,
-          "vws": 145.0,
-          "dirShift": 50.0
+          "dir": 262,
+          "speed": 53.2,
+          "vws": 637.5,
+          "dirShift": 225.0
         },
         {
           "fl": 170,
-          "dir": 258,
-          "speed": 37.6,
-          "vws": 2.5,
-          "dirShift": 525.0
-        },
-        {
-          "fl": 210,
-          "dir": 271,
-          "speed": 70.4,
-          "vws": 820.0,
+          "dir": 275,
+          "speed": 64.1,
+          "vws": 272.5,
           "dirShift": 325.0
         },
         {
+          "fl": 210,
+          "dir": 264,
+          "speed": 114.1,
+          "vws": 1250.0,
+          "dirShift": 275.0
+        },
+        {
           "fl": 250,
-          "dir": 273,
-          "speed": 131.3,
-          "vws": 1522.5,
-          "dirShift": 50.0
+          "dir": 268,
+          "speed": 153.3,
+          "vws": 980.0,
+          "dirShift": 100.0
         },
         {
           "fl": 290,
-          "dir": 272,
-          "speed": 146.8,
-          "vws": 387.5,
-          "dirShift": 25.0
+          "dir": 270,
+          "speed": 160.1,
+          "vws": 170.0,
+          "dirShift": 50.0
         },
         {
           "fl": 330,
-          "dir": 279,
-          "speed": 157.6,
-          "vws": 270.0,
+          "dir": 277,
+          "speed": 168.1,
+          "vws": 200.0,
           "dirShift": 175.0
         },
         {
           "fl": 370,
-          "dir": 279,
-          "speed": 157.6,
+          "dir": 277,
+          "speed": 168.1,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 410,
-          "dir": 272,
-          "speed": 133.1,
-          "vws": 612.5,
-          "dirShift": 175.0
+          "dir": 267,
+          "speed": 141.9,
+          "vws": 655.0,
+          "dirShift": 250.0
         }
       ]
     },
@@ -349,80 +349,80 @@
       "levels": [
         {
           "fl": 10,
-          "dir": 345,
-          "speed": 3.0,
+          "dir": 307,
+          "speed": 28.2,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 50,
-          "dir": 272,
-          "speed": 3.1,
-          "vws": 2.5,
-          "dirShift": 1825.0
+          "dir": 290,
+          "speed": 29.2,
+          "vws": 25.0,
+          "dirShift": 425.0
         },
         {
           "fl": 90,
-          "dir": 246,
-          "speed": 17.8,
-          "vws": 367.5,
-          "dirShift": 650.0
+          "dir": 280,
+          "speed": 25.1,
+          "vws": 102.5,
+          "dirShift": 250.0
         },
         {
           "fl": 130,
-          "dir": 262,
-          "speed": 41.0,
-          "vws": 580.0,
-          "dirShift": 400.0
+          "dir": 269,
+          "speed": 55.7,
+          "vws": 765.0,
+          "dirShift": 275.0
         },
         {
           "fl": 170,
-          "dir": 268,
-          "speed": 47.8,
-          "vws": 170.0,
-          "dirShift": 150.0
+          "dir": 270,
+          "speed": 60.9,
+          "vws": 130.0,
+          "dirShift": 25.0
         },
         {
           "fl": 210,
-          "dir": 264,
-          "speed": 88.6,
-          "vws": 1020.0,
-          "dirShift": 100.0
+          "dir": 259,
+          "speed": 113.3,
+          "vws": 1310.0,
+          "dirShift": 275.0
         },
         {
           "fl": 250,
-          "dir": 266,
-          "speed": 133.9,
-          "vws": 1132.5,
-          "dirShift": 50.0
+          "dir": 264,
+          "speed": 146.7,
+          "vws": 835.0,
+          "dirShift": 125.0
         },
         {
           "fl": 290,
-          "dir": 272,
-          "speed": 145.6,
-          "vws": 292.5,
-          "dirShift": 150.0
+          "dir": 266,
+          "speed": 150.5,
+          "vws": 95.0,
+          "dirShift": 50.0
         },
         {
           "fl": 330,
-          "dir": 276,
-          "speed": 152.0,
-          "vws": 160.0,
-          "dirShift": 100.0
+          "dir": 274,
+          "speed": 157.4,
+          "vws": 172.5,
+          "dirShift": 200.0
         },
         {
           "fl": 370,
-          "dir": 276,
-          "speed": 152.0,
+          "dir": 274,
+          "speed": 157.4,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 410,
-          "dir": 270,
-          "speed": 131.5,
-          "vws": 512.5,
-          "dirShift": 150.0
+          "dir": 264,
+          "speed": 141.2,
+          "vws": 405.0,
+          "dirShift": 250.0
         }
       ]
     },
@@ -431,80 +431,80 @@
       "levels": [
         {
           "fl": 10,
-          "dir": 302,
-          "speed": 6.8,
+          "dir": 309,
+          "speed": 25.1,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 50,
-          "dir": 284,
-          "speed": 9.2,
-          "vws": 60.0,
-          "dirShift": 450.0
+          "dir": 294,
+          "speed": 30.7,
+          "vws": 140.0,
+          "dirShift": 375.0
         },
         {
           "fl": 90,
-          "dir": 264,
-          "speed": 23.2,
-          "vws": 350.0,
-          "dirShift": 500.0
+          "dir": 283,
+          "speed": 35.4,
+          "vws": 117.5,
+          "dirShift": 275.0
         },
         {
           "fl": 130,
-          "dir": 264,
-          "speed": 43.3,
-          "vws": 502.5,
-          "dirShift": 0.0
+          "dir": 270,
+          "speed": 55.3,
+          "vws": 497.5,
+          "dirShift": 325.0
         },
         {
           "fl": 170,
           "dir": 269,
-          "speed": 60.8,
-          "vws": 437.5,
-          "dirShift": 125.0
-        },
-        {
-          "fl": 210,
-          "dir": 264,
-          "speed": 89.6,
-          "vws": 720.0,
-          "dirShift": 125.0
-        },
-        {
-          "fl": 250,
-          "dir": 265,
-          "speed": 132.2,
-          "vws": 1065.0,
+          "speed": 61.9,
+          "vws": 165.0,
           "dirShift": 25.0
         },
         {
-          "fl": 290,
-          "dir": 273,
-          "speed": 144.0,
-          "vws": 295.0,
-          "dirShift": 200.0
+          "fl": 210,
+          "dir": 260,
+          "speed": 111.5,
+          "vws": 1240.0,
+          "dirShift": 225.0
         },
         {
-          "fl": 330,
-          "dir": 276,
-          "speed": 148.9,
-          "vws": 122.5,
+          "fl": 250,
+          "dir": 263,
+          "speed": 144.0,
+          "vws": 812.5,
           "dirShift": 75.0
         },
         {
+          "fl": 290,
+          "dir": 266,
+          "speed": 147.4,
+          "vws": 85.0,
+          "dirShift": 75.0
+        },
+        {
+          "fl": 330,
+          "dir": 273,
+          "speed": 154.1,
+          "vws": 167.5,
+          "dirShift": 175.0
+        },
+        {
           "fl": 370,
-          "dir": 276,
-          "speed": 148.9,
+          "dir": 273,
+          "speed": 154.1,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 410,
-          "dir": 270,
-          "speed": 129.6,
-          "vws": 482.5,
-          "dirShift": 150.0
+          "dir": 264,
+          "speed": 140.7,
+          "vws": 335.0,
+          "dirShift": 225.0
         }
       ]
     },
@@ -513,80 +513,80 @@
       "levels": [
         {
           "fl": 10,
-          "dir": 287,
-          "speed": 7.3,
+          "dir": 304,
+          "speed": 22.2,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 50,
-          "dir": 286,
-          "speed": 9.5,
-          "vws": 55.0,
-          "dirShift": 25.0
+          "dir": 297,
+          "speed": 31.6,
+          "vws": 235.0,
+          "dirShift": 175.0
         },
         {
           "fl": 90,
-          "dir": 267,
-          "speed": 29.1,
-          "vws": 490.0,
-          "dirShift": 475.0
+          "dir": 279,
+          "speed": 41.5,
+          "vws": 247.5,
+          "dirShift": 450.0
         },
         {
           "fl": 130,
-          "dir": 265,
-          "speed": 45.4,
-          "vws": 407.5,
-          "dirShift": 50.0
+          "dir": 268,
+          "speed": 53.5,
+          "vws": 300.0,
+          "dirShift": 275.0
         },
         {
           "fl": 170,
-          "dir": 269,
-          "speed": 76.0,
-          "vws": 765.0,
-          "dirShift": 100.0
+          "dir": 265,
+          "speed": 65.9,
+          "vws": 310.0,
+          "dirShift": 75.0
         },
         {
           "fl": 210,
-          "dir": 265,
-          "speed": 91.0,
-          "vws": 375.0,
+          "dir": 261,
+          "speed": 109.0,
+          "vws": 1077.5,
           "dirShift": 100.0
         },
         {
           "fl": 250,
-          "dir": 265,
-          "speed": 129.5,
-          "vws": 962.5,
-          "dirShift": 0.0
-        },
-        {
-          "fl": 290,
-          "dir": 274,
-          "speed": 140.0,
-          "vws": 262.5,
-          "dirShift": 225.0
-        },
-        {
-          "fl": 330,
-          "dir": 275,
-          "speed": 145.0,
-          "vws": 125.0,
+          "dir": 262,
+          "speed": 141.2,
+          "vws": 805.0,
           "dirShift": 25.0
         },
         {
+          "fl": 290,
+          "dir": 266,
+          "speed": 144.0,
+          "vws": 70.0,
+          "dirShift": 100.0
+        },
+        {
+          "fl": 330,
+          "dir": 272,
+          "speed": 151.0,
+          "vws": 175.0,
+          "dirShift": 150.0
+        },
+        {
           "fl": 370,
-          "dir": 275,
-          "speed": 145.0,
+          "dir": 272,
+          "speed": 151.0,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 410,
-          "dir": 270,
-          "speed": 128.1,
-          "vws": 422.5,
-          "dirShift": 125.0
+          "dir": 264,
+          "speed": 139.0,
+          "vws": 300.0,
+          "dirShift": 200.0
         }
       ]
     },
@@ -595,80 +595,80 @@
       "levels": [
         {
           "fl": 10,
-          "dir": 286,
-          "speed": 7.0,
+          "dir": 294,
+          "speed": 22.5,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 50,
-          "dir": 270,
-          "speed": 14.1,
-          "vws": 177.5,
-          "dirShift": 400.0
-        },
-        {
-          "fl": 90,
-          "dir": 267,
-          "speed": 36.9,
-          "vws": 570.0,
+          "dir": 297,
+          "speed": 30.7,
+          "vws": 205.0,
           "dirShift": 75.0
         },
         {
+          "fl": 90,
+          "dir": 275,
+          "speed": 47.7,
+          "vws": 425.0,
+          "dirShift": 550.0
+        },
+        {
           "fl": 130,
-          "dir": 269,
-          "speed": 53.2,
-          "vws": 407.5,
-          "dirShift": 50.0
+          "dir": 268,
+          "speed": 51.9,
+          "vws": 105.0,
+          "dirShift": 175.0
         },
         {
           "fl": 170,
-          "dir": 266,
-          "speed": 84.1,
-          "vws": 772.5,
+          "dir": 265,
+          "speed": 80.6,
+          "vws": 717.5,
           "dirShift": 75.0
         },
         {
           "fl": 210,
-          "dir": 264,
-          "speed": 94.6,
-          "vws": 262.5,
-          "dirShift": 50.0
+          "dir": 262,
+          "speed": 105.2,
+          "vws": 615.0,
+          "dirShift": 75.0
         },
         {
           "fl": 250,
-          "dir": 265,
-          "speed": 125.8,
-          "vws": 780.0,
+          "dir": 261,
+          "speed": 135.0,
+          "vws": 745.0,
           "dirShift": 25.0
         },
         {
           "fl": 290,
-          "dir": 273,
-          "speed": 131.3,
-          "vws": 137.5,
-          "dirShift": 200.0
-        },
-        {
-          "fl": 330,
-          "dir": 276,
-          "speed": 138.8,
-          "vws": 187.5,
+          "dir": 264,
+          "speed": 138.6,
+          "vws": 90.0,
           "dirShift": 75.0
         },
         {
+          "fl": 330,
+          "dir": 270,
+          "speed": 144.8,
+          "vws": 155.0,
+          "dirShift": 150.0
+        },
+        {
           "fl": 370,
-          "dir": 276,
-          "speed": 138.8,
+          "dir": 270,
+          "speed": 144.8,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 410,
-          "dir": 271,
-          "speed": 124.5,
-          "vws": 357.5,
-          "dirShift": 125.0
+          "dir": 266,
+          "speed": 135.5,
+          "vws": 232.5,
+          "dirShift": 100.0
         }
       ]
     },
@@ -677,80 +677,80 @@
       "levels": [
         {
           "fl": 10,
-          "dir": 320,
-          "speed": 4.9,
+          "dir": 307,
+          "speed": 12.5,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 50,
-          "dir": 271,
-          "speed": 15.6,
-          "vws": 267.5,
-          "dirShift": 1225.0
-        },
-        {
-          "fl": 90,
-          "dir": 263,
-          "speed": 40.5,
-          "vws": 622.5,
+          "dir": 299,
+          "speed": 28.7,
+          "vws": 405.0,
           "dirShift": 200.0
         },
         {
+          "fl": 90,
+          "dir": 273,
+          "speed": 49.5,
+          "vws": 520.0,
+          "dirShift": 650.0
+        },
+        {
           "fl": 130,
-          "dir": 274,
-          "speed": 61.4,
-          "vws": 522.5,
-          "dirShift": 275.0
+          "dir": 268,
+          "speed": 57.1,
+          "vws": 190.0,
+          "dirShift": 125.0
         },
         {
           "fl": 170,
-          "dir": 263,
-          "speed": 83.7,
-          "vws": 557.5,
-          "dirShift": 275.0
-        },
-        {
-          "fl": 210,
-          "dir": 264,
-          "speed": 95.0,
-          "vws": 282.5,
-          "dirShift": 25.0
-        },
-        {
-          "fl": 250,
-          "dir": 266,
-          "speed": 122.6,
-          "vws": 690.0,
-          "dirShift": 50.0
-        },
-        {
-          "fl": 290,
-          "dir": 272,
-          "speed": 123.9,
-          "vws": 32.5,
+          "dir": 262,
+          "speed": 90.8,
+          "vws": 842.5,
           "dirShift": 150.0
         },
         {
+          "fl": 210,
+          "dir": 262,
+          "speed": 102.3,
+          "vws": 287.5,
+          "dirShift": 0.0
+        },
+        {
+          "fl": 250,
+          "dir": 261,
+          "speed": 128.1,
+          "vws": 645.0,
+          "dirShift": 25.0
+        },
+        {
+          "fl": 290,
+          "dir": 263,
+          "speed": 133.9,
+          "vws": 145.0,
+          "dirShift": 50.0
+        },
+        {
           "fl": 330,
-          "dir": 276,
-          "speed": 133.6,
-          "vws": 242.5,
-          "dirShift": 100.0
+          "dir": 270,
+          "speed": 139.1,
+          "vws": 130.0,
+          "dirShift": 175.0
         },
         {
           "fl": 370,
-          "dir": 276,
-          "speed": 133.6,
+          "dir": 270,
+          "speed": 139.1,
           "vws": 0.0,
           "dirShift": 0.0
         },
         {
           "fl": 410,
-          "dir": 272,
-          "speed": 120.2,
-          "vws": 335.0,
-          "dirShift": 100.0
+          "dir": 267,
+          "speed": 130.9,
+          "vws": 205.0,
+          "dirShift": 75.0
         }
       ]
     }
